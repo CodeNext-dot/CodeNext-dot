@@ -1,19 +1,11 @@
-<div data-importer="border" align="center">
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=tokyonight"  />
+<div align="center">
+  <img src="./gif-cosmico.gif" width="200">
 </div>
 
-###
-
 <div align="center">
-  <img src="./gif-cosmico.gif" width="300">
-</div>
-
-###
-
-<div align="center">
-
-[![Typing SVG](https://scribesvg.vercel.app/api/render?lines=Welcome+to+my+profile%21%3BFeel+free+to+explore%3BHave+you+checked+out+my+game+repository%3F%3BThanks+for+stopping+by+%3A%29&center=true&theme=dracula&gradient=ff79c6%2Cbd93f9&background=transparent&cursor=underscore&cursorColor=50fa7b&cursorGlow=1)](https://github.com/dhanushnehru/ScribeSVG)
-
+  <a href="https://github.com/dhanushnehru/ScribeSVG">
+    <img src="https://scribesvg.vercel.app/api/render?lines=Welcome+to+my+profile%21%3BFeel+free+to+explore%3BHave+you+checked+out+my+game+repository%3F%3BThanks+for+stopping+by+%3A%29&center=true&theme=dracula&gradient=ff79c6%2Cbd93f9&background=transparent&cursor=underscore&cursorColor=50fa7b&cursorGlow=1">
+  </a>
 </div>
 
 ###
@@ -114,5 +106,5 @@ I'm an aspiring <strong>software developer</strong> passionate about technology 
 ###
 
 <div data-importer="border" align="center">
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=tokyonight"  />
+  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=tokyonight"  />
 </div>
