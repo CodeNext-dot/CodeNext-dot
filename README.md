@@ -57,28 +57,30 @@ I'm an aspiring <strong>software developer</strong> passionate about technology 
 <br>
 <br>
 <br>
+
 <table align="center">
   <tr>
     <td align="center">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CodeNext-dot&layout=compact&theme=midnight-purple&hide_border=true&langs_count=5&card_width=400" height="400" alt="Most Used Languages" />
+      <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=CodeNext-dot&layout=compact&theme=midnight-purple&hide_border=true&langs_count=5&card_width=400" height="180" alt="Most Used Languages" />
     </td>
     <td align="center">
-      <img src="https://streak-stats.demolab.com?user=codenext-dot&locale=en&mode=daily&theme=midnight-purple&hide_border=true&border_radius=5&order=3" height="400" alt="Streak graph" />
+      <img src="https://streak-stats.demolab.com?user=CodeNext-dot&theme=midnight-purple&hide_border=true&border_radius=5" height="180" alt="Streak graph" />
     </td>
   </tr>
   <tr>
     <td align="center">
       <a href="https://github.com/CodeNext-dot/Development">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=CodeNext-dot&repo=Development&theme=midnight-purple&hide_border=true" />
+        <img src="https://github-stats-extended.vercel.app/api/pin/?username=CodeNext-dot&repo=Development&theme=midnight-purple&hide_border=true" />
       </a>
     </td>
     <td align="center">
       <a href="https://github.com/CodeNext-dot/Games">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=CodeNext-dot&repo=Games&theme=midnight-purple&hide_border=true" />
+        <img src="https://github-stats-extended.vercel.app/api/pin/?username=CodeNext-dot&repo=Games&theme=midnight-purple&hide_border=true" />
       </a>
     </td>
   </tr>
 </table>
+
 
 ###
 
